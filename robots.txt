@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://branchoria-sites.github.io/website-20261220_174717-scientifically-pitsf/sitemap.xml
+Sitemap: http://starflight-limits.branchoria.com/sitemap.xml
