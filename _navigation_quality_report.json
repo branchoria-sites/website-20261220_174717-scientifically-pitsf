@@ -1,0 +1,498 @@
+{
+  "generated_at_utc": "2026-12-21T02:35:26.210501Z",
+  "report_schema_version": 1,
+  "summary": {
+    "total_pages_with_permalink": 5,
+    "visible_pages": 5,
+    "hidden_pages": 0,
+    "hidden_topic_index_pages": 0,
+    "hidden_flagged_pages": 0,
+    "visible_pages_without_inbound_links": 0,
+    "visible_orphan_pages": 0,
+    "visible_pages_with_empty_branch_sections": 0,
+    "visible_pages_with_missing_parent_target": 0,
+    "branch_navigation_coverage_percent": 100.0,
+    "inline_internal_edge_count": 11,
+    "inline_internal_target_page_count": 4,
+    "visible_pages_gaining_inbound_from_inline_links": 0,
+    "visible_pages_without_inline_inbound_links": 1,
+    "visible_pages_with_inline_outbound_links": 5,
+    "visible_pages_without_inline_outbound_links": 0,
+    "average_inline_inbound_links_per_visible_page": 2.2,
+    "unresolved_inline_internal_target_count": 0,
+    "related_report_edge_count": 16,
+    "related_report_cross_root_edge_count": 0,
+    "related_report_target_page_count": 5,
+    "visible_pages_with_related_report_panel": 4,
+    "visible_pages_without_related_report_panel": 1,
+    "related_report_panel_coverage_percent": 80.0,
+    "average_related_report_links_per_visible_page": 3.2,
+    "unresolved_related_report_target_count": 0,
+    "sample_edge_count": 45
+  },
+  "samples": {
+    "visible_without_inbound_links": [],
+    "visible_orphan_pages": [],
+    "visible_empty_branch_sections": [],
+    "visible_missing_parent_target": [],
+    "visible_gaining_inbound_from_inline_links": [],
+    "visible_without_inline_inbound_links": [
+      {
+        "basename": "Scientifically_plausible_interstel_3b8308_index",
+        "title": "All Topics",
+        "permalink": "/scientifically-plausible-interstellar-travel-in-sc/contents/"
+      }
+    ],
+    "visible_without_inline_outbound_links": [],
+    "visible_without_related_report_panel": [
+      {
+        "basename": "Scientifically_plausible_interstel_3b8308_index",
+        "title": "All Topics",
+        "permalink": "/scientifically-plausible-interstellar-travel-in-sc/contents/"
+      }
+    ],
+    "top_inline_internal_targets": [
+      {
+        "basename": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "title": "Can a Generation Ship Keep People Alive for Centuries?",
+        "permalink": "/can-a-generation-ship-keep-people-alive/",
+        "inline_inbound_count": 4
+      },
+      {
+        "basename": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "title": "Interstellar Science",
+        "permalink": "/interstellar-science/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "title": "Which Interstellar Drive Ideas Could Survive Real Physics?",
+        "permalink": "/which-interstellar-drive-ideas-could/",
+        "inline_inbound_count": 3
+      },
+      {
+        "basename": "Scientifically_plausible_interstel_3b8308",
+        "title": "Can Science Fiction's Starships Survive Real Physics?",
+        "permalink": "/scientifically-plausible-interstellar/",
+        "inline_inbound_count": 1
+      }
+    ],
+    "top_related_report_targets": [
+      {
+        "basename": "Scientifically_plausible_interstel_3b8308_index",
+        "title": "All Topics",
+        "permalink": "/scientifically-plausible-interstellar-travel-in-sc/contents/",
+        "related_panel_inbound_count": 4
+      },
+      {
+        "basename": "Scientifically_plausible_interstel_3b8308",
+        "title": "Can Science Fiction's Starships Survive Real Physics?",
+        "permalink": "/scientifically-plausible-interstellar/",
+        "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "title": "Can a Generation Ship Keep People Alive for Centuries?",
+        "permalink": "/can-a-generation-ship-keep-people-alive/",
+        "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "title": "Interstellar Science",
+        "permalink": "/interstellar-science/",
+        "related_panel_inbound_count": 3
+      },
+      {
+        "basename": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "title": "Which Interstellar Drive Ideas Could Survive Real Physics?",
+        "permalink": "/which-interstellar-drive-ideas-could/",
+        "related_panel_inbound_count": 3
+      }
+    ],
+    "unresolved_inline_internal_targets": [],
+    "unresolved_related_report_targets": [],
+    "edge_samples": [
+      {
+        "from": "Scientifically_plausible_interstel_3b8308",
+        "to": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "type": "child"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308",
+        "to": "Scientifically_plausible_interstel_3b8308_index",
+        "type": "child"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308",
+        "to": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "type": "child"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308",
+        "to": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "type": "child"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "to": "Scientifically_plausible_interstel_3b8308",
+        "type": "parent"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "to": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "type": "sibling"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "to": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "type": "sibling"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "to": "Scientifically_plausible_interstel_3b8308",
+        "type": "ancestor"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "to": "Scientifically_plausible_interstel_3b8308",
+        "type": "parent"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "to": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "type": "sibling"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "to": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "type": "sibling"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "to": "Scientifically_plausible_interstel_3b8308",
+        "type": "ancestor"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "to": "Scientifically_plausible_interstel_3b8308",
+        "type": "parent"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "to": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "type": "sibling"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "to": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "type": "sibling"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "to": "Scientifically_plausible_interstel_3b8308",
+        "type": "ancestor"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_index",
+        "to": "Scientifically_plausible_interstel_3b8308",
+        "type": "parent"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_index",
+        "to": "Scientifically_plausible_interstel_3b8308",
+        "type": "ancestor"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308",
+        "to": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "to": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "to": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "to": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "to": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "to": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "to": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_index",
+        "to": "Scientifically_plausible_interstel_3b8308",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_index",
+        "to": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_index",
+        "to": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_index",
+        "to": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308",
+        "to": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "type": "related_report"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308",
+        "to": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "type": "related_report"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308",
+        "to": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "type": "related_report"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308",
+        "to": "Scientifically_plausible_interstel_3b8308_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "to": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "type": "related_report"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "to": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "type": "related_report"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "to": "Scientifically_plausible_interstel_3b8308",
+        "type": "related_report"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "to": "Scientifically_plausible_interstel_3b8308_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "to": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "type": "related_report"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "to": "Scientifically_plausible_interstel_3b8308",
+        "type": "related_report"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "to": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "type": "related_report"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "to": "Scientifically_plausible_interstel_3b8308_index",
+        "type": "related_report"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "to": "Scientifically_plausible_interstel_3b8308",
+        "type": "related_report"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "to": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "type": "related_report"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "to": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "type": "related_report"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "to": "Scientifically_plausible_interstel_3b8308_index",
+        "type": "related_report"
+      }
+    ],
+    "inline_edge_samples": [
+      {
+        "from": "Scientifically_plausible_interstel_3b8308",
+        "to": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "to": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "to": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "to": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "to": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "to": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "to": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_index",
+        "to": "Scientifically_plausible_interstel_3b8308",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_index",
+        "to": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_index",
+        "to": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "type": "inline_internal"
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_index",
+        "to": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "type": "inline_internal"
+      }
+    ],
+    "related_report_edge_samples": [
+      {
+        "from": "Scientifically_plausible_interstel_3b8308",
+        "to": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308",
+        "to": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308",
+        "to": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308",
+        "to": "Scientifically_plausible_interstel_3b8308_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "to": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "to": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "to": "Scientifically_plausible_interstel_3b8308",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "to": "Scientifically_plausible_interstel_3b8308_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "to": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "to": "Scientifically_plausible_interstel_3b8308",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "to": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "to": "Scientifically_plausible_interstel_3b8308_index",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "to": "Scientifically_plausible_interstel_3b8308",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "to": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "to": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+        "type": "related_report",
+        "cross_root": false
+      },
+      {
+        "from": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+        "to": "Scientifically_plausible_interstel_3b8308_index",
+        "type": "related_report",
+        "cross_root": false
+      }
+    ]
+  },
+  "findings": []
+}

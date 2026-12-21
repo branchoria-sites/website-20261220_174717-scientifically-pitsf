@@ -1,0 +1,124 @@
+{
+  "generated_at_utc": "2026-12-21T02:35:26.196561Z",
+  "mode": "warn_only",
+  "summary": {
+    "pages_with_stage2_metadata": 4,
+    "pages_with_zero_infographics": 1,
+    "pages_review_recommended": 1,
+    "warning_reason_counts": {
+      "missing_infographic_metadata": 1
+    }
+  },
+  "pages": [
+    {
+      "basename": "Scientifically_plausible_interstel_3b8308_index",
+      "title": "Scientifically plausible interstellar travel in sc: All Topics",
+      "infographic_count": 0,
+      "templates": [],
+      "roles": [],
+      "titles": [],
+      "role_diversity_count": 0,
+      "max_title_similarity": 0.0,
+      "review_recommended": true,
+      "warning_reasons": [
+        "missing_infographic_metadata"
+      ]
+    },
+    {
+      "basename": "Scientifically_plausible_interstel_3b8308",
+      "title": "Can Science Fiction's Starships Survive Real Physics?",
+      "infographic_count": 3,
+      "templates": [
+        "timeline_chain",
+        "versus",
+        "list_vertical"
+      ],
+      "roles": [
+        "chronology",
+        "comparison",
+        "summary"
+      ],
+      "titles": [
+        "Interstellar Propulsion Engineering Stages",
+        "Relativistic Travel Trade offs",
+        "Human Survival Strategies for Interstellar Travel"
+      ],
+      "role_diversity_count": 3,
+      "max_title_similarity": 0.125,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+      "title": "Can a Generation Ship Keep People Alive for Centuries?",
+      "infographic_count": 3,
+      "templates": [
+        "process_steps",
+        "fact_box_sidebar",
+        "cards_grid"
+      ],
+      "roles": [
+        "process",
+        "summary",
+        "summary"
+      ],
+      "titles": [
+        "Generation Ship Concept Check Key Stages",
+        "Human Model Trade offs for Interstellar Travel",
+        "Closed Ecology Industrial Components"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.0,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+      "title": "How Much of Interstellar Holds Up Against Real Relativity?",
+      "infographic_count": 3,
+      "templates": [
+        "tug_of_war",
+        "timeline_history",
+        "tree_map"
+      ],
+      "roles": [
+        "other",
+        "chronology",
+        "taxonomy"
+      ],
+      "titles": [
+        "Interstellar Physics: Fact vs Fiction",
+        "Relativistic Consequences on Miller's Planet",
+        "Interstellar Plausibility Categories"
+      ],
+      "role_diversity_count": 2,
+      "max_title_similarity": 0.143,
+      "review_recommended": false,
+      "warning_reasons": []
+    },
+    {
+      "basename": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+      "title": "Which Interstellar Drive Ideas Could Survive Real Physics?",
+      "infographic_count": 3,
+      "templates": [
+        "quadrant",
+        "orbital_rings",
+        "comparison_columns"
+      ],
+      "roles": [
+        "comparison",
+        "other",
+        "comparison"
+      ],
+      "titles": [
+        "Interstellar Propulsion Technology Trade offs",
+        "Fusion Reactor Engineering Requirements",
+        "Mission Type Propulsion Selection"
+      ],
+      "role_diversity_count": 1,
+      "max_title_similarity": 0.125,
+      "review_recommended": false,
+      "warning_reasons": []
+    }
+  ]
+}

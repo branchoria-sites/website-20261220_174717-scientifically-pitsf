@@ -1,0 +1,288 @@
+{
+  "version": 1,
+  "page_count": 4,
+  "total_page_seconds": 72.4184,
+  "average_page_seconds": 18.1046,
+  "phase_totals_seconds": {
+    "media_svg": 63.614,
+    "monetization": 6.7758,
+    "quality_write": 0.9239,
+    "content_assembly": 0.7889,
+    "internal_links": 0.1558,
+    "content_cleanup_final": 0.1312,
+    "content_cleanup_initial": 0.0143,
+    "youtube": 0.0138,
+    "preparation": 0.0004
+  },
+  "slowest_pages": [
+    {
+      "base_name": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 19.3082,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0122,
+        "internal_links": 0.0391,
+        "content_cleanup_final": 0.0299,
+        "media_svg": 16.8499,
+        "youtube": 0.0031,
+        "content_assembly": 0.1883,
+        "monetization": 1.9894,
+        "quality_write": 0.1961
+      }
+    },
+    {
+      "base_name": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 18.9255,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0013,
+        "internal_links": 0.0451,
+        "content_cleanup_final": 0.0308,
+        "media_svg": 16.802,
+        "youtube": 0.0029,
+        "content_assembly": 0.1511,
+        "monetization": 1.697,
+        "quality_write": 0.1952
+      }
+    },
+    {
+      "base_name": "Scientifically_plausible_interstel_3b8308",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 18.5931,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.0574,
+        "content_cleanup_final": 0.0373,
+        "media_svg": 14.8735,
+        "youtube": 0.0056,
+        "content_assembly": 0.3055,
+        "monetization": 3.0111,
+        "quality_write": 0.3018
+      }
+    },
+    {
+      "base_name": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 15.5916,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0002,
+        "internal_links": 0.0142,
+        "content_cleanup_final": 0.0332,
+        "media_svg": 15.0886,
+        "youtube": 0.0022,
+        "content_assembly": 0.144,
+        "monetization": 0.0783,
+        "quality_write": 0.2308
+      }
+    }
+  ],
+  "pages": [
+    {
+      "base_name": "Scientifically_plausible_interstel_3b8308",
+      "level": 1,
+      "outcome": "rebuilt",
+      "total_seconds": 18.5931,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0006,
+        "internal_links": 0.0574,
+        "content_cleanup_final": 0.0373,
+        "media_svg": 14.8735,
+        "youtube": 0.0056,
+        "content_assembly": 0.3055,
+        "monetization": 3.0111,
+        "quality_write": 0.3018
+      }
+    },
+    {
+      "base_name": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 19.3082,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0122,
+        "internal_links": 0.0391,
+        "content_cleanup_final": 0.0299,
+        "media_svg": 16.8499,
+        "youtube": 0.0031,
+        "content_assembly": 0.1883,
+        "monetization": 1.9894,
+        "quality_write": 0.1961
+      }
+    },
+    {
+      "base_name": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 18.9255,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0013,
+        "internal_links": 0.0451,
+        "content_cleanup_final": 0.0308,
+        "media_svg": 16.802,
+        "youtube": 0.0029,
+        "content_assembly": 0.1511,
+        "monetization": 1.697,
+        "quality_write": 0.1952
+      }
+    },
+    {
+      "base_name": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+      "level": 2,
+      "outcome": "rebuilt",
+      "total_seconds": 15.5916,
+      "phases": {
+        "preparation": 0.0001,
+        "content_cleanup_initial": 0.0002,
+        "internal_links": 0.0142,
+        "content_cleanup_final": 0.0332,
+        "media_svg": 15.0886,
+        "youtube": 0.0022,
+        "content_assembly": 0.144,
+        "monetization": 0.0783,
+        "quality_write": 0.2308
+      }
+    }
+  ],
+  "timed_pages": 4,
+  "denominator_scope": "timed_pages_only",
+  "parallel": {
+    "enabled": true,
+    "mode": "process",
+    "worker_count": 3,
+    "workers_raw": "auto",
+    "max_workers": 3,
+    "progress_interval_seconds": 60.0,
+    "queued_rebuild_pages": 4,
+    "reused_pages": 0,
+    "rebuilt_pages": 4,
+    "error_pages": 0,
+    "page_work_wall_seconds": 39.9297,
+    "rebuilt_pages_per_minute": 6.0106,
+    "queued_rebuild_pages_per_minute": 6.0106,
+    "apparent_page_work_speedup": 1.8136,
+    "worker_cpu_clock": "process",
+    "worker_cpu_seconds": 45.9375,
+    "worker_process_cpu_seconds": 45.9375,
+    "worker_thread_cpu_seconds": 45.9218,
+    "worker_cpu_to_wall_ratio": 1.1505,
+    "page_work_parallel_efficiency": 0.6045,
+    "worker_cpu_per_slot": 0.3835,
+    "youtube_cache_prepare": {
+      "entries": 11,
+      "updated": false,
+      "elapsed_seconds": 0.0012
+    },
+    "process_worker_diagnostics": {
+      "completed_pages": 4,
+      "successful_pages": 4,
+      "failed_pages": 0,
+      "worker_summary": {
+        "36444": {
+          "pages": 2,
+          "successes": 2,
+          "failures": 0,
+          "total_worker_seconds": 34.2002,
+          "max_worker_seconds": 18.6008,
+          "total_worker_process_cpu_seconds": 22.4375,
+          "total_worker_thread_cpu_seconds": 22.4375,
+          "total_worker_cpu_seconds": 22.4375,
+          "last_base_name": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d"
+        },
+        "44820": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 19.3155,
+          "max_worker_seconds": 19.3155,
+          "total_worker_process_cpu_seconds": 11.5781,
+          "total_worker_thread_cpu_seconds": 11.5781,
+          "total_worker_cpu_seconds": 11.5781,
+          "last_base_name": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f"
+        },
+        "49524": {
+          "pages": 1,
+          "successes": 1,
+          "failures": 0,
+          "total_worker_seconds": 18.9359,
+          "max_worker_seconds": 18.9359,
+          "total_worker_process_cpu_seconds": 11.9219,
+          "total_worker_thread_cpu_seconds": 11.9062,
+          "total_worker_cpu_seconds": 11.9219,
+          "last_base_name": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921"
+        }
+      },
+      "slowest_worker_pages": [
+        {
+          "base_name": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f",
+          "level": 2,
+          "success": true,
+          "worker_pid": 44820,
+          "worker_duration_seconds": 19.3155,
+          "worker_process_cpu_seconds": 11.5781,
+          "worker_thread_cpu_seconds": 11.5781,
+          "total_seconds": 19.3082,
+          "worker_started_at_utc": "2026-12-21T02:34:29.164725Z",
+          "worker_finished_at_utc": "2026-12-21T02:34:48.472941Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921",
+          "level": 2,
+          "success": true,
+          "worker_pid": 49524,
+          "worker_duration_seconds": 18.9359,
+          "worker_process_cpu_seconds": 11.9219,
+          "worker_thread_cpu_seconds": 11.9062,
+          "total_seconds": 18.9255,
+          "worker_started_at_utc": "2026-12-21T02:34:35.998063Z",
+          "worker_finished_at_utc": "2026-12-21T02:34:54.923590Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Scientifically_plausible_interstel_3b8308",
+          "level": 1,
+          "success": true,
+          "worker_pid": 36444,
+          "worker_duration_seconds": 18.6008,
+          "worker_process_cpu_seconds": 11.1719,
+          "worker_thread_cpu_seconds": 11.1719,
+          "total_seconds": 18.5931,
+          "worker_started_at_utc": "2026-12-21T02:34:22.518346Z",
+          "worker_finished_at_utc": "2026-12-21T02:34:41.111517Z",
+          "result_merge_seconds": 0.0
+        },
+        {
+          "base_name": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d",
+          "level": 2,
+          "success": true,
+          "worker_pid": 36444,
+          "worker_duration_seconds": 15.5994,
+          "worker_process_cpu_seconds": 11.2656,
+          "worker_thread_cpu_seconds": 11.2656,
+          "total_seconds": 15.5916,
+          "worker_started_at_utc": "2026-12-21T02:34:41.119457Z",
+          "worker_finished_at_utc": "2026-12-21T02:34:56.711131Z",
+          "result_merge_seconds": 0.0
+        }
+      ],
+      "cpu_clock": "process",
+      "worker_cpu_seconds": 45.9375,
+      "total_worker_cpu_seconds": 45.9375,
+      "worker_process_cpu_seconds": 45.9375,
+      "worker_thread_cpu_seconds": 45.9218,
+      "total_worker_process_cpu_seconds": 45.9375,
+      "total_worker_thread_cpu_seconds": 45.9218
+    }
+  }
+}

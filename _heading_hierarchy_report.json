@@ -1,0 +1,493 @@
+{
+  "site_id": "l1-20261220-e-interstellar-travel",
+  "status": "measured",
+  "pages_read": 5,
+  "pages_with_violations": 0,
+  "total_violations": 0,
+  "pages": [
+    {
+      "path": "Scientifically_plausible_interstel_3b8308.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Can Science Fiction's Starships Survive Real Physics?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 918,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1063,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2399,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The limit that shapes every story",
+            "position": 5854,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What credible propulsion looks like on paper",
+            "position": 14409,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Time dilation is real; shortcuts are not",
+            "position": 18975,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Generation ships and suspended animation: the human machine is the hard part",
+            "position": 23293,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Interstellar as a test case",
+            "position": 27984,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "How to tell hard science fiction from physics-shaped fantasy",
+            "position": 36647,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 45460,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Star Wars ARC-170 Fighter Spaceship Replica Model Kit – Episode III Revenge Sith",
+            "position": 50868,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Star Trek USS Voyager Model Kit 1:1:700 XXL 3D Print READ!!!!",
+            "position": 55457,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Interstellar Sci-Fi Spaceship Building Blocks MOC Model Kit DIY Bricks Toy Gift",
+            "position": 60452,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Sci Fi Starship Fleet 5 Model Kit Card Set Interceptor Freighter Space Gift",
+            "position": 64662,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 68060,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 16,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Scientifically_plausible_interstel_3b8308_generation_ships_a6e71f.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Can a Generation Ship Keep People Alive for Centuries?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1074,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1219,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2565,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The six-step check for any generation-ship concept",
+            "position": 5454,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Closed life support for four hundred years",
+            "position": 18910,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Hibernation, torpor and seed-ship alternatives",
+            "position": 29293,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Society, maintenance and failure modes mid-voyage",
+            "position": 36373,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What generation-ship fiction gets right and usually skips",
+            "position": 45680,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 51551,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Interstellar (2014) POSTER #497",
+            "position": 57360,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Interstellar spaceship in deep spac Framed Wall Art Poster Canvas Print Picture",
+            "position": 62489,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Interstellar Movie Poster A1 A2 A3",
+            "position": 67181,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Interstellar (2014) POSTER / 70x50cm / 91,5x61cm / 100x70cm / #303",
+            "position": 72746,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 77083,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Scientifically_plausible_interstel_3b8308_index.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Scientifically plausible interstellar travel in sc: All Topics",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Explore Topics in Scientifically plausible interstellar travel in sc",
+            "position": 72,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 2,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Scientifically_plausible_interstel_3b8308_interstellar_film_physics_22657d.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "How Much of Interstellar Holds Up Against Real Relativity?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 615,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 760,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2608,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The verdict at a glance",
+            "position": 3407,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Miller's planet and what extreme time dilation really costs",
+            "position": 14979,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The wormhole shortcut versus traversable-wormhole theory",
+            "position": 22918,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "The tesseract: plot device, not established quantum physics",
+            "position": 31250,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "What Interstellar gets right as a plausibility test",
+            "position": 37221,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 48008,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Interstellar Spaceship Framed Wall Art Poster Canvas Print Picture",
+            "position": 53473,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Interstellar Movie Poster A1 A2 A3",
+            "position": 58152,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Interstellar (2014) POSTER #497",
+            "position": 63641,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Interstellar Spaceship Framed Wall Art Poster Canvas Print Picture",
+            "position": 68744,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 72263,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 15,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    },
+    {
+      "path": "Scientifically_plausible_interstel_3b8308_plausible_drives_fe4921.md",
+      "audit": {
+        "schema_version": 1,
+        "headings": [
+          {
+            "level": 1,
+            "text": "Which Interstellar Drive Ideas Could Survive Real Physics?",
+            "position": 0,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Follow this branch",
+            "position": 1074,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "More in this section",
+            "position": 1219,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Introduction",
+            "position": 2567,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Quick verdict: fusion, antimatter or laser sail?",
+            "position": 6205,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Fusion: best energy story, hardest engineering",
+            "position": 15876,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Antimatter: maximum energy density, minimum practical supply",
+            "position": 20840,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Laser sails: the energy stays home, but stopping is the trap",
+            "position": 26373,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Dust, radiation and waste heat decide the mass budget",
+            "position": 33305,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Where established physics ends and speculation starts",
+            "position": 39198,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Marketplace Samples",
+            "position": 44230,
+            "id": "merchant-block-title"
+          },
+          {
+            "level": 3,
+            "text": "Star Trek USS Voyager Model Kit 1:1:700 XXL 3D Print READ!!!!",
+            "position": 49996,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Star Wars ARC-170 Fighter Spaceship Replica Model Kit – Episode III Revenge Sith",
+            "position": 54993,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Serenity – Firefly 3D Printed Spaceship Model Kit | Sci-Fi Fan Gift | UK Made",
+            "position": 59218,
+            "id": null
+          },
+          {
+            "level": 3,
+            "text": "Interstellar Sci-Fi Spaceship Building Blocks MOC Model Kit DIY Bricks Toy Gift",
+            "position": 63442,
+            "id": null
+          },
+          {
+            "level": 2,
+            "text": "Endnotes",
+            "position": 66838,
+            "id": null
+          }
+        ],
+        "skipped_levels": [],
+        "multiple_h1": [],
+        "no_initial_h1": false,
+        "empty_headings": [],
+        "advisories": {
+          "no_subsection_after_h1": []
+        },
+        "summary": {
+          "total_headings": 16,
+          "violation_count": 0,
+          "h1_count": 1
+        }
+      }
+    }
+  ]
+}

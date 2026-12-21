@@ -1,0 +1,21 @@
+{
+ "schema_version": 1,
+ "constraint": "TITLE_SERP_BOUND_V1",
+ "bound": 60,
+ "audited": 5,
+ "violations": 0,
+ "findings": [],
+ "grants_authority": false,
+ "enforced_findings": [
+  {
+   "schema_version": 1,
+   "constraint": "TITLE_SERP_BOUND_V1",
+   "page_id": "Scientifically_plausible_interstel_3b8308_index",
+   "title": "Scientifically plausible interstellar travel in sc: All Topics",
+   "char_count": 62,
+   "bound": 60,
+   "derived_serp_title": "Scientifically plausible interstellar travel in sc: All",
+   "seo_title_set": true
+  }
+ ]
+}

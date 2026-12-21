@@ -1,0 +1,145 @@
+{
+  "schema_version": "1.2",
+  "site": {
+    "id": "l1-20261220-e-interstellar-travel",
+    "identity_source": "legacy_job_id",
+    "network": "unassigned",
+    "title": "Starflight Limits",
+    "canonical_url": "https://branchoria-sites.github.io",
+    "description": "Practical guides on Starflight Limits, organized for fast browsing and comparison.",
+    "primary_focus_id": "science",
+    "focus_ids": [
+      "science",
+      "technology"
+    ],
+    "primary_topic_ids": [],
+    "primary_subject_ids": []
+  },
+  "release_id": "release-a5c937d28ee3f529ea40",
+  "previous_release_id": "",
+  "generated_at": "2026-12-21T02:34:59Z",
+  "entity_entrypoints": [],
+  "pages": [
+    {
+      "id": "l1-20261220-e-interstellar-travel:page:391172a4374e9a8ec09c13d3",
+      "logical_id": "scientifically-plausible-interstel-3b8308",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/scientifically-plausible-interstellar/",
+      "title": "Can Science Fiction's Starships Survive Real Physics?",
+      "summary": "Scientifically plausible interstellar travel in science fiction is not a single technology but a discipline: stories that accept known physics and then ask what engineering, energy and human arrangements would be needed to cross light-years.",
+      "hierarchy": {
+        "level": 1,
+        "parent_id": null
+      },
+      "tags": [
+        "scientifically-plausible-interstellar-travel-in-sc"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:7762ee05ede915acd64d13b9e11c16f2a471ae875d01eea07423fc6d8cf956c2",
+      "reconciliation_fingerprint": "sha256:2468fa72e1b5223cfdc3359bf4472b48ed392607fcd7298c2bf795760aded4ee",
+      "updated_at": "2026-12-21T02:34:37Z"
+    },
+    {
+      "id": "l1-20261220-e-interstellar-travel:page:b4c58feb2e501ca402569e29",
+      "logical_id": "scientifically-plausible-interstel-3b8308-generation-ships-a6e71f",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/can-a-generation-ship-keep-people-alive/",
+      "title": "Can a Generation Ship Keep People Alive for Centuries?",
+      "summary": "A multi-century voyage is less a rocket problem than a closed-ecology and social-stability problem that no design has solved.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-e-interstellar-travel:page:391172a4374e9a8ec09c13d3"
+      },
+      "tags": [
+        "scientifically-plausible-interstellar-travel-in-sc",
+        "generation-ships"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:31ce54727651825c4483ed63939168f917d279ce0db98cb79fe44a116fd4ee10",
+      "reconciliation_fingerprint": "sha256:bc5b1dea60fad10049a7d79c95a22c3bea76ad6401a8f419356cbd0531b265e6",
+      "updated_at": "2026-12-21T02:34:46Z"
+    },
+    {
+      "id": "l1-20261220-e-interstellar-travel:page:0053adf898de1ec00fa409fa",
+      "logical_id": "scientifically-plausible-interstel-3b8308:index",
+      "identity_source": "generated_parent_logical_id",
+      "canonical_url": "https://branchoria-sites.github.io/scientifically-plausible-interstellar-travel-in-sc/contents/",
+      "title": "All Topics",
+      "summary": "Guide to sub-topic pages of Scientifically plausible interstellar travel in sc, covering Can a Generation Ship Keep People Alive..., Interstellar Science and Which Interstellar Drive Ideas Could....",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-e-interstellar-travel:page:391172a4374e9a8ec09c13d3"
+      },
+      "tags": [],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:e36fa9e27257357557ca4758f0fb5037d79d93806a00f814fc87be948e2c48f3",
+      "reconciliation_fingerprint": "sha256:b1f702a38bc0b6e22a0b0dcc500924eb0c59d39385f5e06008623b88fcd3fa55",
+      "updated_at": "2026-12-21"
+    },
+    {
+      "id": "l1-20261220-e-interstellar-travel:page:f322c2b1ef2151317a8a4a61",
+      "logical_id": "scientifically-plausible-interstel-3b8308-interstellar-film-physics-22657d",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/interstellar-science/",
+      "title": "Interstellar Science",
+      "summary": "The film gets gravitational time dilation roughly right and leans on a wormhole that remains speculative physics rather than engineering.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-e-interstellar-travel:page:391172a4374e9a8ec09c13d3"
+      },
+      "tags": [
+        "scientifically-plausible-interstellar-travel-in-sc",
+        "interstellar-science"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:60c0b683460122b7ddac3791669a12d87be1c153dc44456a5d1b21aece008bd8",
+      "reconciliation_fingerprint": "sha256:f84685e47ba00c712bf864b381690688b1ba5f246e7f0f636b6f6ab2fbbc9888",
+      "updated_at": "2026-12-21T02:34:56Z"
+    },
+    {
+      "id": "l1-20261220-e-interstellar-travel:page:01fac0c81b0d7a392fd369a9",
+      "logical_id": "scientifically-plausible-interstel-3b8308-plausible-drives-fe4921",
+      "identity_source": "article_manifest",
+      "canonical_url": "https://branchoria-sites.github.io/which-interstellar-drive-ideas-could/",
+      "title": "Which Interstellar Drive Ideas Could Survive Real Physics?",
+      "summary": "Every credible interstellar drive must solve energy, propellant and stopping power, and only a few designs come close on paper.",
+      "hierarchy": {
+        "level": 2,
+        "parent_id": "l1-20261220-e-interstellar-travel:page:391172a4374e9a8ec09c13d3"
+      },
+      "tags": [
+        "scientifically-plausible-interstellar-travel-in-sc",
+        "plausible-drives"
+      ],
+      "entities": [],
+      "entity_ids": [],
+      "collection_ids": [],
+      "time_periods": [],
+      "topic_ids": [],
+      "geography_ids": [],
+      "content_fingerprint": "sha256:3143888df32b9f4c1f9f863e3d2ab9741a8e7866a9210332b511d23821ebba06",
+      "reconciliation_fingerprint": "sha256:9acdec2364495d80acc320d876e753a36cd70745b6166d0e00ca973da17ae0a7",
+      "updated_at": "2026-12-21T02:34:52Z"
+    }
+  ]
+}

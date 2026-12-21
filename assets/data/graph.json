@@ -1,0 +1,90 @@
+{
+ "nodes": [
+  {
+   "id": "/scientifically-plausible-interstellar/",
+   "label": "Can Science Fiction's Starships Survive Real Physics?",
+   "kind": "page",
+   "words": 1918
+  },
+  {
+   "id": "/can-a-generation-ship-keep-people-alive/",
+   "label": "Can a Generation Ship Keep People Alive for Centuries?",
+   "kind": "page",
+   "words": 1413
+  },
+  {
+   "id": "/interstellar-science/",
+   "label": "How Much of Interstellar Holds Up Against Real Relativity?",
+   "kind": "page",
+   "words": 918
+  },
+  {
+   "id": "/which-interstellar-drive-ideas-could/",
+   "label": "Which Interstellar Drive Ideas Could Survive Real Physics?",
+   "kind": "page",
+   "words": 1351
+  }
+ ],
+ "edges": [
+  {
+   "source": "/scientifically-plausible-interstellar/",
+   "target": "/can-a-generation-ship-keep-people-alive/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/scientifically-plausible-interstellar/",
+   "target": "/interstellar-science/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/scientifically-plausible-interstellar/",
+   "target": "/which-interstellar-drive-ideas-could/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/can-a-generation-ship-keep-people-alive/",
+   "target": "/interstellar-science/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/can-a-generation-ship-keep-people-alive/",
+   "target": "/scientifically-plausible-interstellar/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/can-a-generation-ship-keep-people-alive/",
+   "target": "/which-interstellar-drive-ideas-could/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/interstellar-science/",
+   "target": "/can-a-generation-ship-keep-people-alive/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/interstellar-science/",
+   "target": "/scientifically-plausible-interstellar/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/interstellar-science/",
+   "target": "/which-interstellar-drive-ideas-could/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/which-interstellar-drive-ideas-could/",
+   "target": "/can-a-generation-ship-keep-people-alive/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/which-interstellar-drive-ideas-could/",
+   "target": "/interstellar-science/",
+   "kind": "links_to"
+  },
+  {
+   "source": "/which-interstellar-drive-ideas-could/",
+   "target": "/scientifically-plausible-interstellar/",
+   "kind": "links_to"
+  }
+ ]
+}
